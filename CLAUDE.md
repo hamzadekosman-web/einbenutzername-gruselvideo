@@ -1,4 +1,4 @@
-# Gruselvideo-Studio (Kurzvideos, Deutsch)
+# Video-Studio (animierte Kurzvideos, Deutsch, alle Genres)
 
 Ziel: viele **eigene**, hochwertige animierte Kurzvideos (9:16, 1080×1920, 30 fps) für TikTok und Shorts.
 Alles Sichtbare und Gesprochene ist Deutsch.
@@ -35,7 +35,11 @@ Code:
 - **Remotion:** `interpolate` braucht streng steigende inputRange. Bei Rückwärtsbewegung die Ausgabe tauschen, nicht den Input.
 - **Untertitel** dürfen Gesichter und Karten nicht verdecken. Bei Nahaufnahmen y anpassen (`CAPY`).
 - **QA vor dem finalen Render:** ein Bild pro Szene als Kontaktbogen (`ffmpeg … hstack`) prüfen. Gesichter unter Mützen und Überlappungen sind typische Fehler.
-- **3D (Blender 5.3 via `pip install bpy`):**
+- **3D bevorzugt über Remotion + Three.js** (`@remotion/three`, `src/three/Test3D.tsx`):
+  - Rendern mit `--gl=swangle`, ca. 1,3 s pro Bild bei 1080×1920. Etwa 10× schneller als Blender hier, damit sind ganze 3D-Videos machbar.
+  - Toon-Look über `meshToonMaterial` und `gradientMap`.
+  - Regeln: Animation nur über `useCurrentFrame()`, kein `useFrame`. Kamera mit `useThree` setzen. Testszene war zu dunkel, Licht großzügiger setzen.
+- **3D über Blender 5.3 (`pip install bpy`):**
   - Läuft hier, aber nur auf der CPU: Cycles ca. 13 s pro Bild bei 540×960, EEVEE per Software ca. 130 s.
   - Hier nur kurze 3D-Clips. Lange 3D-Videos brauchen den GPU-PC des Nutzers.
 - **Mix:** Ziel ca. −14 bis −16 LUFS, True Peak ≤ 0 dBFS.
@@ -43,3 +47,11 @@ Code:
 ## Projekte
 - `docs/`: Projekt 0 (Übungs-Rekonstruktion eines fremden Videos, nicht veröffentlichen). Analyse, Besetzung, Sprechertext.
 - Neue eigene Videos: je Video ein Ordner `videos/NN-titel/` mit Sprechertext, `shots.txt` und Notizen.
+
+## ECC-Skills (aus affaan-m/everything-claude-code, MIT)
+Liegen in `.claude/skills/`, ohne Hooks. Vor Animationsarbeit lesen:
+- `remotion-video-creation`: 29 Regeln zu Timing, Übergängen, 3D, Untertiteln und Audio.
+- `motion-*`: Bewegungsmuster.
+- `manim-video`, `video-editing`, `fal-ai-media`: KI-Video, braucht einen fal.ai-Schlüssel.
+- `short-video-distribution`: Veröffentlichen.
+Neu installieren: `bash <ecc>/install.sh --target claude-project --skills <ids>`
