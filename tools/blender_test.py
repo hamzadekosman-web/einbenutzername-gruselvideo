@@ -1,4 +1,6 @@
-import bpy,math,time
+import bpy,math,time,os,sys
+# Aufruf: blender -b --python tools/blender_test.py [-- CPU|GPU]
+DEV=(sys.argv[sys.argv.index('--')+1] if '--' in sys.argv else 'GPU').upper()
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S=bpy.context.scene
 def mat(n,c,e=0):
@@ -23,8 +25,10 @@ bpy.ops.object.light_add(type='AREA',location=(3,-6,6));L=bpy.context.object;L.d
 bpy.ops.object.light_add(type='POINT',location=(0,2,4));bpy.context.object.data.energy=400;bpy.context.object.data.color=(1,0.1,0.1)
 w=bpy.data.worlds.new('w');S.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(0.01,0.01,0.03,1)
 bpy.ops.object.camera_add(location=(0,-9,2.6),rotation=(math.radians(85),0,0));S.camera=bpy.context.object
-S.render.engine='CYCLES';S.cycles.device='CPU';S.cycles.samples=24;S.cycles.use_denoising=True
+S.render.engine='CYCLES';S.cycles.device=DEV
+if DEV=='GPU':
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import blender_gpu;print('backend',blender_gpu.enable(S));S.cycles.samples=int(os.environ.get('SAMPLES',24));S.cycles.use_denoising=True
 S.render.resolution_x=1080;S.render.resolution_y=1920;S.render.resolution_percentage=50
 S.view_settings.view_transform='AgX'
-S.render.filepath='/tmp/claude-0/s/666376144416/scratchpad/b3d_test.png'
-t=time.time();bpy.ops.render.render(write_still=True);print('render s',round(time.time()-t,1))
+S.render.filepath=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','out',f'b3d_test_{DEV.lower()}.png')
+t=time.time();bpy.ops.render.render(write_still=True);print('render',DEV,'s',round(time.time()-t,1))

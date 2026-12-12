@@ -7,6 +7,14 @@ Alles Sichtbare und Gesprochene ist Deutsch.
 `bash tools/setup.sh` installiert npm-Pakete, numpy/scipy, Piper-TTS (Stimme: Thorsten) und die SFX-Bibliothek.
 Chromium für Remotion: `--browser-executable=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell`
 
+### Lokal auf dem GPU-PC des Nutzers (Windows 11, GTX 1650 4 GB, i5-9400F), eingerichtet Dez. 2026
+- Vorhanden: Node, Python 3.12 (`python`, nicht `python3`), ffmpeg, Blender 5.3 unter `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`.
+- `tools/setup.sh` ist für Linux. Unter Windows statt dessen: `npm install`, `python -m pip install numpy scipy`, Piper für Windows liegt in `~/.cache/piper/piper/piper.exe` mit Stimme `voice/de-thorsten-low.onnx` (passt zu `build/tts.py`), `python scripts/sfx.py build/sfx`.
+- **Remotion:** kein `--browser-executable` nötig (lädt eigene Headless Shell). Bei langem Projektpfad (> 260 Zeichen) schlägt das Entpacken fehl → Projekt per `subst R: <pfad>` auf ein kurzes Laufwerk legen und dort arbeiten.
+- **Three.js mit GPU:** `--gl=angle` statt `--gl=swangle`. Test3D: 30 Bilder in 11 s (angle) statt 38 s (swangle), ca. 3,4× schneller.
+- **Blender mit GPU:** Cycles nutzt OptiX auf der GTX 1650 (in den Blender-Voreinstellungen gespeichert, `tools/blender_gpu.py`). Achtung: `read_factory_settings` setzt das zurück → in eigenen Skripten danach `blender_gpu.enable(scene)` aufrufen (Beispiel `tools/blender_test.py`). Testszene 540×960, 256 Samples: GPU 50 s, CPU 153 s.
+- Aufruf: `blender -b --python tools/blender_test.py -- GPU` (oder `CPU`), Samples über Umgebungsvariable `SAMPLES`. Nur 4 GB VRAM: große Szenen/Texturen sparsam halten.
+
 ## Pipeline (2D, Remotion + SVG)
 1. `build/lines.txt`: Sprechertext, eine Zeile je Satz: `ID|Untertitel mit wort^r / wort^b (rot/blau hervorgehoben)|Aussprache (optional)|Stimme (narr/kid/monster/silbon)`.
 2. Stimme:
