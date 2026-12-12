@@ -77,3 +77,25 @@ Ziel ist ein **eigener** Stil im gleichen Genre, keine Kopie.
   - Echte Fälle nur mit geprüften Fakten.
   - Keine identifizierbaren lebenden deutschen Privatpersonen (Persönlichkeitsrecht).
   - Erfundenes nicht als „wahre Geschichte“ ausgeben.
+
+## Comic-Story-Baukasten (`src/comic/`)
+Erster Test ist `PhantomTest` (18 s, 17 Panels, Render 1080p ca. 70 s). Daten in `videos/00-test-phantom/build.py` → `src/data/phantom.json`.
+- `kit.tsx`:
+  - `SketchDefs` (zitternde Tuschelinie, Seed alle 3 Frames, Schraffur-Patterns)
+  - `Face` (Ausdrücke neutral/serious/suspicious/fear/shock/smile, Schweiß, Blinzeln, Haare)
+  - `Torso`, `GloveHand`, `Swab`, `PanelCam` (Zoom, Drift, Wackeln)
+- Panels werden auf Wortanfänge geschnitten (`W(line, wordIdx)`).
+- Untertitel: 1–2 Wörter, Playfair Display 900, Schlüsselwörter rot.
+- Eigener Look gegenüber BEGGYDONE: roter Akzent statt Tropfen, Speedlines, Vignette und Grain.
+- Schwäche bleibt: Gesichter sind cartoonig, nicht halbrealistisch. Für mehr Realismus KI-Bilder (fal.ai) als Hintergründe und Figuren.
+
+## Ideen aus ähnlichen Projekten (Dez. 2026 gelesen)
+Gelesen: fahniazz/claude-shorts-skills, howznguyen/shorts-kit, ilyass-oa/story-video-studio.
+- **Hook:** höchstens 8 Wörter, nennt eine Folge oder eine verbotene Tatsache, keinen Kontext. Er muss im Bild, im gesprochenen Text und im Untertitel funktionieren, auch stumm.
+- **Fakten und Legende trennen:** Belegtes klar sagen, Legenden kennzeichnen („Man erzählt…“). Nie ein Datum oder Detail erfinden.
+- **Ich kann nichts hören.** Messwerte nennen (Pegel, Wörter pro Minute, Stille-Anteil), den Nutzer zuhören lassen.
+- **Sprechtempo:** Zu langsames TTS (< 130 Wörter pro Minute) wirkt tot. Pausen kürzen, Tonhöhe beim Beschleunigen beibehalten.
+- **ElevenLabs-Tags:** nur dokumentierte wie `[whispering]`, höchstens ca. 1 pro 25 Wörter, und jede Aufnahme auf mitgesprochene Tags prüfen.
+- **Abwechslung:** Nicht immer derselbe Look oder Erzähler. Je Video Thema, Look und Stimme passend wählen und protokollieren (Serien-Log).
+- **TikTok-Reichweite:** Videos, die nicht in die For-You-Page kommen, ziehen das ganze Konto runter. Je Video den Anteil der For-You-Zugriffe prüfen und grenzwertige Inhalte (Gewalt, Schimpfwörter) vermeiden.
+- **Qualitätssicherung:** QA-Agenten bzw. -Schritte (Skript, Ton, Bild, Paket) vor jedem Export. Liste bekannter Fehler pflegen.

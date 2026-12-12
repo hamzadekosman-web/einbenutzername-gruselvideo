@@ -1,0 +1,7 @@
+P01|Sechzehn Jahre jagte die Polizei eine Frau.|narr
+P02|Ihre DNA klebte an vierzig Tatorten.|narr
+P03|Einbrüche. Diebstähle. Sogar ein Mord an einer Polizistin.|narr
+P04|Die Zeitungen nannten sie: das Phantom von Heilbronn.|narr
+P05|Dann fiel einem Ermittler etwas auf.|narr
+P06|Die Frau hatte nie ein Verbrechen begangen.|narr
+P07|Sie hat nur die Wattestäbchen verpackt.|narr
