@@ -323,12 +323,12 @@ for o in (P['sh-1'], P['sh1']):
 S.render.engine = 'BLENDER_EEVEE'
 e = S.eevee
 e.taa_render_samples = SAMPLES
-e.use_raytracing = True
+e.use_raytracing = os.environ.get('RT', '1') == '1'
 e.use_shadows = True
 e.use_fast_gi = True
 S.render.use_motion_blur = True
 S.render.motion_blur_shutter = 0.5
-S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, 100
+S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, int(os.environ.get('PCT', '100'))
 S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Punchy'
 S.view_settings.exposure = float(os.environ.get('EXPO', '-0.3'))
 S.render.image_settings.file_format = 'PNG'
@@ -373,7 +373,8 @@ if MODE == 'still':
         S.frame_set(f); S.render.filepath = os.path.join(OUT, f'still_{tag}.png')
         t = time.time(); bpy.ops.render.render(write_still=True); print('STILL', tag, round(time.time() - t, 1), 's')
 else:
-    S.render.filepath = os.path.join(OUT, 'f_')
+    S.frame_end = int(os.environ.get('FRAMES', S.frame_end))
+    S.render.filepath = os.path.join(OUT, os.environ.get('PREFIX', 'f_'))
     bpy.ops.render.render(animation=True)
     n = S.frame_end - S.frame_start + 1
     print('ANIM', n, 'Bilder', round(time.time() - t0, 1), 's', round((time.time() - t0) / n, 2), 's/Bild')
