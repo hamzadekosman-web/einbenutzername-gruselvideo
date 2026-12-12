@@ -7,3 +7,4 @@ build/sfx/
 build/el/
 build/*.wav
 .bvenv/
+*.tar.gz
