@@ -1,0 +1,94 @@
+L01|Das blaue^b Rad hat deinen Retter gewählt.
+L02|Das rote^r Rad hat deinen Albtraum^r gewählt.
+L03|Aber die Räder hörten nicht^r auf!^r
+L04|Alle Retter^b gegen alle Albträume.^r
+L05|Wirst du überleben?^r
+L06|Es ist 1:25 Uhr nachts.|Es ist ein Uhr fünfundzwanzig nachts.
+L07|Weihnachtsmorgen.^r
+L08|Du schleichst mit deinem kleinen Bruder raus, um die größte Lichtershow von Ohio^r zu sehen.
+L09|Dann wird jedes Licht rot.^r
+L10|Schlittenglocken^r auf dem Dach.
+L12|Seine Unartig-Liste hat nur einen Namen.
+L13|Deinen.^r
+L14|Und er hat Freunde^r mitgebracht.
+L15|Dann ruft Mama deinen Namen von der Straße.
+L16|Aber Mama schläft^r zu Hause.
+L17|Du versteckst deinen Bruder hinter dem riesigen aufblasbaren Weihnachtsmann.^r
+L18|Dann rote Augen,^b auf dem Dach nebenan.
+L19|Ein Blick,
+L20|der Hängling erstarrt.^b
+L21|Aber eine Kette reißt Nachtauge aus dem Himmel.
+L22|In Rußhorns Sack.^r
+L23|Brumm^b reißt eine Laterne aus dem Gehweg und schwingt sie.
+L24|Rußhorn fängt sie.
+L25|Mit einer Hand.^r
+L26|In den Sack.
+L27|Weinen, aus dem Gully.
+L28|Die Nebelmutter.^b
+L29|Ein kleiner Junge, aus den Bäumen.
+L30|„Mama?“^r|Mama?|kid
+L31|Es ist der Stimmendieb.
+L32|Sie folgt ihm.
+L33|Sie kommt nie^r zurück.
+L34|Die Luft wird eiskalt.
+L35|Der Frostmäher.^b
+L36|Rußhorn schreibt noch einen Namen auf seine Liste.
+L37|Frostmäher.^r
+L38|Ketten um die Eissichel.
+L39|In den Sack.^r
+L40|Vier Retter.
+L41|Vier Verluste.^r
+L42|Rußhorn geht auf dich zu.
+L43|„Unartig.“^r|Unartig.|monster
+L44|Dann hörst du etwas anderes.
+L45|Ein Pfiff.^b
+L46|Weit weg.
+L47|Weit weg heißt nah.^b
+L48|Der Hängling fällt auf ihn herab.
+L49|Er fängt ihn, ohne hinzusehen.
+L50|Vier^b übrig.
+L51|Das Eisgerippe besteht eh fast nur aus Knochen.
+L52|Ein Pfiff.
+L53|Drei^b übrig.
+L54|Der Kettenhund rennt direkt in den offenen Sack.
+L55|Zwei^b übrig.
+L56|Der Stimmendieb benutzt die Stimme von Knochenpfeifers Mutter.
+L57|Großer Fehler.
+L58|Sie ist die, die ihn verflucht^b hat.
+L59|Einer übrig.
+L60|Zwei Monster.
+L61|Der Knochenpfeifer pfeift.
+L62|Rußhorn schüttelt seine Glocken.^r
+L63|Die Glocken gewinnen.
+L64|Ketten schnappen um seinen Hals.^r
+L65|Rußhorn schleift ihn die Straße entlang, mitten durch den riesigen Weihnachtsmann.^r
+L66|Dein Bruder steht jetzt ungeschützt^r da.
+L67|Rußhorn reißt Knochenpfeifers Sack auf.
+L68|Knochen^r überall.
+L69|Zum ersten Mal hört der Knochenpfeifer auf^r zu pfeifen.
+L70|Rußhorn stopft ihn in den großen Sack.
+L71|Dann greift er nach deinem Bruder.^r
+L72|Dann ein Pfiff.
+L73|Aus dem Inneren^b des Sacks.
+L74|Eine knochige Hand reißt heraus und reißt die Glocken^b von Rußhorns Gürtel.
+L75|Keine^b Glocken mehr.
+L76|Sie kämpfen sich bis ganz hoch aufs Dach.^b
+L77|Rußhorn wirft ihn zweimal runter.
+L78|Er klettert zweimal wieder hoch.
+L79|Der Knochenpfeifer zählt Rußhorns Knochen^b laut.
+L80|Bei neunzig
+L81|beißt er ihm den Arm^r ab.
+L82|Nur Knochen.
+L83|Kein Blut.
+L84|Er fängt wieder^b an zu zählen.
+L85|Nur noch eine Hand.
+L86|Bei 206 fällt^b Rußhorn.|Bei zweihundertsechs fällt Rußhorn.
+L87|Es kostet ihn alles, was er noch hat, um ihn in den Sack zu falten.
+L88|Die Hörner^b zuletzt.
+L89|Der Knochenpfeifer hebt seinen Arm auf.
+L90|Und die Unartig-Liste.^r
+L91|Er liest einen Namen vor.
+L92|„Deinen.“^r|Deinen.|silbon
+L93|Er faltet sie in seinen Sack.^b
+L94|Dein kleiner Bruder flüstert:
+L95|„Jetzt stehst du auf seiner^r Liste.“^r|Jetzt stehst du auf seiner Liste.|kid

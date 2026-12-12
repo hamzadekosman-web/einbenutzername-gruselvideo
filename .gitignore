@@ -1,0 +1,9 @@
+node_modules/
+out/
+public/*.wav
+build/vo/
+build/vo_piper/
+build/sfx/
+build/el/
+build/*.wav
+.bvenv/

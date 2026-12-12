@@ -1,0 +1,707 @@
+{
+"vo": "/home/user/video-projekt/build/vo.wav",
+"events": [
+{
+"sfx": "drone_low",
+"at": 0,
+"beat": "Grund-Drone",
+"bed": true,
+"gain": -19,
+"dur": 180.26666666666668
+},
+{
+"sfx": "drone_tense",
+"at": 19.997,
+"beat": "Spannung ab rotem Licht",
+"bed": true,
+"gain": -20,
+"dur": 147.70299999999997
+},
+{
+"sfx": "wind",
+"at": 12.9,
+"beat": "Wind",
+"bed": true,
+"gain": -24,
+"dur": 167.36666666666667
+},
+{
+"sfx": "riser",
+"at": 0.2,
+"beat": "Räder",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "glitch_hit",
+"at": 5.0,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whoosh",
+"at": 5.46,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "whoosh",
+"at": 7.3,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "sub_boom",
+"at": 7.633,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 10.633,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "reverse_swell",
+"at": 19.347,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "sub_boom",
+"at": 19.997,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "glitch_hit",
+"at": 19.997,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "sleigh_bells",
+"at": 21.167,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "stinger_jumpscare",
+"at": 22.867,
+"beat": "",
+"bed": false,
+"gain": -3
+},
+{
+"sfx": "scream_monster",
+"at": 22.947,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "chains_drag",
+"at": 23.667,
+"beat": "",
+"bed": false,
+"gain": -16
+},
+{
+"sfx": "whoosh",
+"at": 26.9,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "sub_boom",
+"at": 28.733,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 29.433,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 30.433,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "breathing_monster",
+"at": 28.733,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "bones_clatter",
+"at": 29.433,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "scream_monster",
+"at": 30.433,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "whisper",
+"at": 32.153,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "heartbeat",
+"at": 33.833,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "stinger_jumpscare",
+"at": 35.733,
+"beat": "",
+"bed": false,
+"gain": -5
+},
+{
+"sfx": "footstep_snow",
+"at": 36.833,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "heartbeat_fast",
+"at": 40.5,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "reverse_swell",
+"at": 41.16,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "sub_boom",
+"at": 43.8,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whoosh",
+"at": 43.8,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whoosh",
+"at": 44.6,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "glass_tap",
+"at": 45.5,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "chains_drag",
+"at": 47.113,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "scream_monster",
+"at": 48.013,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "door_slam",
+"at": 49.592,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "scream_monster",
+"at": 50.933,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "door_slam",
+"at": 51.983,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whoosh",
+"at": 53.383,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "door_slam",
+"at": 55.193,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "door_slam",
+"at": 57.927,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "crying_distant",
+"at": 58.167,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "crying_distant",
+"at": 60.967,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "whoosh",
+"at": 65.167,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "reverse_swell",
+"at": 67.667,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 69.784,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "chains_drag",
+"at": 74.667,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "door_slam",
+"at": 76.389,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "glitch_hit",
+"at": 77.367,
+"beat": "",
+"bed": false,
+"gain": -16
+},
+{
+"sfx": "heartbeat",
+"at": 78.467,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "footstep_heavy",
+"at": 79.867,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sleigh_bells",
+"at": 79.867,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "breathing_monster",
+"at": 81.532,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whistle",
+"at": 84.347,
+"beat": "",
+"bed": false,
+"gain": -16
+},
+{
+"sfx": "whistle",
+"at": 86.367,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 88.033,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whistle",
+"at": 88.033,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "whoosh",
+"at": 88.933,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "door_slam",
+"at": 90.829,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "bones_clatter",
+"at": 92.6,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whistle",
+"at": 96.302,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "bones_clatter",
+"at": 96.702,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "scream_monster",
+"at": 98.2,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "footstep_heavy",
+"at": 98.2,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "door_slam",
+"at": 100.18,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whisper",
+"at": 103.64,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "sub_boom",
+"at": 104.867,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "door_slam",
+"at": 108.933,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "heartbeat",
+"at": 109.733,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whistle",
+"at": 111.333,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "sleigh_bells",
+"at": 113.233,
+"beat": "",
+"bed": false,
+"gain": -2
+},
+{
+"sfx": "sleigh_bells",
+"at": 114.733,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "sleigh_bells",
+"at": 115.201,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "chains_drag",
+"at": 116.433,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "chains_drag",
+"at": 118.367,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "air_hiss",
+"at": 120.287,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "heartbeat_fast",
+"at": 122.633,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "cloth_rip",
+"at": 125.58,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "bones_clatter",
+"at": 127.3,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "silence_drop",
+"at": 128.7,
+"beat": "",
+"bed": false
+},
+{
+"sfx": "door_slam",
+"at": 133.593,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "heartbeat_fast",
+"at": 134.067,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whistle",
+"at": 135.813,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "cloth_rip",
+"at": 139.337,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "sleigh_bells",
+"at": 141.37,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sleigh_bells",
+"at": 143.2,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "door_slam",
+"at": 144.5,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whoosh",
+"at": 145.14,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whoosh",
+"at": 146.633,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "door_slam",
+"at": 148.127,
+"beat": "",
+"bed": false,
+"gain": -6
+},
+{
+"sfx": "whisper",
+"at": 150.367,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "bones_clatter",
+"at": 151.687,
+"beat": "",
+"bed": false,
+"gain": -12
+},
+{
+"sfx": "flesh_slash",
+"at": 154.767,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "scream_monster",
+"at": 154.935,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "whisper",
+"at": 158.133,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "sub_boom",
+"at": 161.877,
+"beat": "",
+"bed": false,
+"gain": -4
+},
+{
+"sfx": "door_slam",
+"at": 166.875,
+"beat": "",
+"bed": false,
+"gain": -8
+},
+{
+"sfx": "music_box_eerie",
+"at": 167.7,
+"beat": "",
+"bed": false,
+"gain": -10
+},
+{
+"sfx": "whistle",
+"at": 175.467,
+"beat": "",
+"bed": false,
+"gain": -14
+},
+{
+"sfx": "sub_boom",
+"at": 178.939,
+"beat": "",
+"bed": false,
+"gain": -10
+}
+]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "horror-folklore-short",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts HorrorShort out/video.mp4",
+    "sheet": "remotion still src/index.ts CharacterSheet out/character-sheet.png",
+    "board": "remotion still src/index.ts Storyboard out/storyboard.png"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0",
+    "@remotion/cli": "4.0.290",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}

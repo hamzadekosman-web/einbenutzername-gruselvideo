@@ -1,0 +1,472 @@
+{
+"L01": {
+"cap": "Das blaue^b Rad hat deinen Retter gewählt.",
+"dur": 1.991,
+"voice": "narr"
+},
+"L02": {
+"cap": "Das rote^r Rad hat deinen Albtraum^r gewählt.",
+"dur": 2.298,
+"voice": "narr"
+},
+"L03": {
+"cap": "Aber die Räder hörten nicht^r auf!^r",
+"dur": 1.462,
+"voice": "narr"
+},
+"L04": {
+"cap": "Alle Retter^b gegen alle Albträume.^r",
+"dur": 1.898,
+"voice": "narr"
+},
+"L05": {
+"cap": "Wirst du überleben?^r",
+"dur": 0.957,
+"voice": "narr"
+},
+"L06": {
+"cap": "Es ist 1:25 Uhr nachts.",
+"dur": 2.022,
+"voice": "narr"
+},
+"L07": {
+"cap": "Weihnachtsmorgen.^r",
+"dur": 0.903,
+"voice": "narr"
+},
+"L08": {
+"cap": "Du schleichst mit deinem kleinen Bruder raus, um die größte Lichtershow von Ohio^r zu sehen.",
+"dur": 4.279,
+"voice": "narr"
+},
+"L09": {
+"cap": "Dann wird jedes Licht rot.^r",
+"dur": 1.703,
+"voice": "narr"
+},
+"L10": {
+"cap": "Schlittenglocken^r auf dem Dach.",
+"dur": 1.245,
+"voice": "narr"
+},
+"L12": {
+"cap": "Seine Unartig-Liste hat nur einen Namen.",
+"dur": 2.302,
+"voice": "narr"
+},
+"L13": {
+"cap": "Deinen.^r",
+"dur": 0.447,
+"voice": "narr"
+},
+"L14": {
+"cap": "Und er hat Freunde^r mitgebracht.",
+"dur": 1.587,
+"voice": "narr"
+},
+"L15": {
+"cap": "Dann ruft Mama deinen Namen von der Straße.",
+"dur": 2.156,
+"voice": "narr"
+},
+"L16": {
+"cap": "Aber Mama schläft^r zu Hause.",
+"dur": 1.501,
+"voice": "narr"
+},
+"L17": {
+"cap": "Du versteckst deinen Bruder hinter dem riesigen aufblasbaren Weihnachtsmann.^r",
+"dur": 3.428,
+"voice": "narr"
+},
+"L18": {
+"cap": "Dann rote Augen,^b auf dem Dach nebenan.",
+"dur": 2.473,
+"voice": "narr"
+},
+"L19": {
+"cap": "Ein Blick,",
+"dur": 0.581,
+"voice": "narr"
+},
+"L20": {
+"cap": "der Hängling erstarrt.^b",
+"dur": 1.267,
+"voice": "narr"
+},
+"L21": {
+"cap": "Aber eine Kette reißt Nachtauge aus dem Himmel.",
+"dur": 2.168,
+"voice": "narr"
+},
+"L22": {
+"cap": "In Rußhorns Sack.^r",
+"dur": 1.18,
+"voice": "narr"
+},
+"L23": {
+"cap": "Brumm^b reißt eine Laterne aus dem Gehweg und schwingt sie.",
+"dur": 2.744,
+"voice": "narr"
+},
+"L24": {
+"cap": "Rußhorn fängt sie.",
+"dur": 1.117,
+"voice": "narr"
+},
+"L25": {
+"cap": "Mit einer Hand.^r",
+"dur": 0.931,
+"voice": "narr"
+},
+"L26": {
+"cap": "In den Sack.",
+"dur": 0.701,
+"voice": "narr"
+},
+"L27": {
+"cap": "Weinen, aus dem Gully.",
+"dur": 1.274,
+"voice": "narr"
+},
+"L28": {
+"cap": "Die Nebelmutter.^b",
+"dur": 0.854,
+"voice": "narr"
+},
+"L29": {
+"cap": "Ein kleiner Junge, aus den Bäumen.",
+"dur": 1.741,
+"voice": "narr"
+},
+"L30": {
+"cap": "„Mama?“^r",
+"dur": 0.592,
+"voice": "kid"
+},
+"L31": {
+"cap": "Es ist der Stimmendieb.",
+"dur": 1.151,
+"voice": "narr"
+},
+"L32": {
+"cap": "Sie folgt ihm.",
+"dur": 0.798,
+"voice": "narr"
+},
+"L33": {
+"cap": "Sie kommt nie^r zurück.",
+"dur": 1.192,
+"voice": "narr"
+},
+"L34": {
+"cap": "Die Luft wird eiskalt.",
+"dur": 1.516,
+"voice": "narr"
+},
+"L35": {
+"cap": "Der Frostmäher.^b",
+"dur": 0.912,
+"voice": "narr"
+},
+"L36": {
+"cap": "Rußhorn schreibt noch einen Namen auf seine Liste.",
+"dur": 2.377,
+"voice": "narr"
+},
+"L37": {
+"cap": "Frostmäher.^r",
+"dur": 0.74,
+"voice": "narr"
+},
+"L38": {
+"cap": "Ketten um die Eissichel.",
+"dur": 1.237,
+"voice": "narr"
+},
+"L39": {
+"cap": "In den Sack.^r",
+"dur": 0.723,
+"voice": "narr"
+},
+"L40": {
+"cap": "Vier Retter.",
+"dur": 0.709,
+"voice": "narr"
+},
+"L41": {
+"cap": "Vier Verluste.^r",
+"dur": 0.887,
+"voice": "narr"
+},
+"L42": {
+"cap": "Rußhorn geht auf dich zu.",
+"dur": 1.326,
+"voice": "narr"
+},
+"L43": {
+"cap": "„Unartig.“^r",
+"dur": 0.909,
+"voice": "monster"
+},
+"L44": {
+"cap": "Dann hörst du etwas anderes.",
+"dur": 1.459,
+"voice": "narr"
+},
+"L45": {
+"cap": "Ein Pfiff.^b",
+"dur": 0.547,
+"voice": "narr"
+},
+"L46": {
+"cap": "Weit weg.",
+"dur": 0.674,
+"voice": "narr"
+},
+"L47": {
+"cap": "Weit weg heißt nah.^b",
+"dur": 1.431,
+"voice": "narr"
+},
+"L48": {
+"cap": "Der Hängling fällt auf ihn herab.",
+"dur": 1.549,
+"voice": "narr"
+},
+"L49": {
+"cap": "Er fängt ihn, ohne hinzusehen.",
+"dur": 1.653,
+"voice": "narr"
+},
+"L50": {
+"cap": "Vier^b übrig.",
+"dur": 0.854,
+"voice": "narr"
+},
+"L51": {
+"cap": "Das Eisgerippe besteht eh fast nur aus Knochen.",
+"dur": 2.259,
+"voice": "narr"
+},
+"L52": {
+"cap": "Ein Pfiff.",
+"dur": 0.585,
+"voice": "narr"
+},
+"L53": {
+"cap": "Drei^b übrig.",
+"dur": 0.805,
+"voice": "narr"
+},
+"L54": {
+"cap": "Der Kettenhund rennt direkt in den offenen Sack.",
+"dur": 2.294,
+"voice": "narr"
+},
+"L55": {
+"cap": "Zwei^b übrig.",
+"dur": 0.823,
+"voice": "narr"
+},
+"L56": {
+"cap": "Der Stimmendieb benutzt die Stimme von Knochenpfeifers Mutter.",
+"dur": 2.817,
+"voice": "narr"
+},
+"L57": {
+"cap": "Großer Fehler.",
+"dur": 0.956,
+"voice": "narr"
+},
+"L58": {
+"cap": "Sie ist die, die ihn verflucht^b hat.",
+"dur": 1.834,
+"voice": "narr"
+},
+"L59": {
+"cap": "Einer übrig.",
+"dur": 0.861,
+"voice": "narr"
+},
+"L60": {
+"cap": "Zwei Monster.",
+"dur": 0.956,
+"voice": "narr"
+},
+"L61": {
+"cap": "Der Knochenpfeifer pfeift.",
+"dur": 1.573,
+"voice": "narr"
+},
+"L62": {
+"cap": "Rußhorn schüttelt seine Glocken.^r",
+"dur": 1.583,
+"voice": "narr"
+},
+"L63": {
+"cap": "Die Glocken gewinnen.",
+"dur": 1.078,
+"voice": "narr"
+},
+"L64": {
+"cap": "Ketten schnappen um seinen Hals.^r",
+"dur": 1.671,
+"voice": "narr"
+},
+"L65": {
+"cap": "Rußhorn schleift ihn die Straße entlang, mitten durch den riesigen Weihnachtsmann.^r",
+"dur": 4.014,
+"voice": "narr"
+},
+"L66": {
+"cap": "Dein Bruder steht jetzt ungeschützt^r da.",
+"dur": 1.905,
+"voice": "narr"
+},
+"L67": {
+"cap": "Rußhorn reißt Knochenpfeifers Sack auf.",
+"dur": 2.155,
+"voice": "narr"
+},
+"L68": {
+"cap": "Knochen^r überall.",
+"dur": 1.285,
+"voice": "narr"
+},
+"L69": {
+"cap": "Zum ersten Mal hört der Knochenpfeifer auf^r zu pfeifen.",
+"dur": 2.766,
+"voice": "narr"
+},
+"L70": {
+"cap": "Rußhorn stopft ihn in den großen Sack.",
+"dur": 2.117,
+"voice": "narr"
+},
+"L71": {
+"cap": "Dann greift er nach deinem Bruder.^r",
+"dur": 1.422,
+"voice": "narr"
+},
+"L72": {
+"cap": "Dann ein Pfiff.",
+"dur": 0.908,
+"voice": "narr"
+},
+"L73": {
+"cap": "Aus dem Inneren^b des Sacks.",
+"dur": 1.347,
+"voice": "narr"
+},
+"L74": {
+"cap": "Eine knochige Hand reißt heraus und reißt die Glocken^b von Rußhorns Gürtel.",
+"dur": 3.818,
+"voice": "narr"
+},
+"L75": {
+"cap": "Keine^b Glocken mehr.",
+"dur": 0.943,
+"voice": "narr"
+},
+"L76": {
+"cap": "Sie kämpfen sich bis ganz hoch aufs Dach.^b",
+"dur": 1.9,
+"voice": "narr"
+},
+"L77": {
+"cap": "Rußhorn wirft ihn zweimal runter.",
+"dur": 1.803,
+"voice": "narr"
+},
+"L78": {
+"cap": "Er klettert zweimal wieder hoch.",
+"dur": 1.474,
+"voice": "narr"
+},
+"L79": {
+"cap": "Der Knochenpfeifer zählt Rußhorns Knochen^b laut.",
+"dur": 2.451,
+"voice": "narr"
+},
+"L80": {
+"cap": "Bei neunzig",
+"dur": 0.784,
+"voice": "narr"
+},
+"L81": {
+"cap": "beißt er ihm den Arm^r ab.",
+"dur": 1.189,
+"voice": "narr"
+},
+"L82": {
+"cap": "Nur Knochen.",
+"dur": 0.793,
+"voice": "narr"
+},
+"L83": {
+"cap": "Kein Blut.",
+"dur": 0.68,
+"voice": "narr"
+},
+"L84": {
+"cap": "Er fängt wieder^b an zu zählen.",
+"dur": 1.318,
+"voice": "narr"
+},
+"L85": {
+"cap": "Nur noch eine Hand.",
+"dur": 1.043,
+"voice": "narr"
+},
+"L86": {
+"cap": "Bei 206 fällt^b Rußhorn.",
+"dur": 1.921,
+"voice": "narr"
+},
+"L87": {
+"cap": "Es kostet ihn alles, was er noch hat, um ihn in den Sack zu falten.",
+"dur": 3.028,
+"voice": "narr"
+},
+"L88": {
+"cap": "Die Hörner^b zuletzt.",
+"dur": 1.109,
+"voice": "narr"
+},
+"L89": {
+"cap": "Der Knochenpfeifer hebt seinen Arm auf.",
+"dur": 1.995,
+"voice": "narr"
+},
+"L90": {
+"cap": "Und die Unartig-Liste.^r",
+"dur": 1.399,
+"voice": "narr"
+},
+"L91": {
+"cap": "Er liest einen Namen vor.",
+"dur": 1.335,
+"voice": "narr"
+},
+"L92": {
+"cap": "„Deinen.“^r",
+"dur": 0.566,
+"voice": "silbon"
+},
+"L93": {
+"cap": "Er faltet sie in seinen Sack.^b",
+"dur": 1.451,
+"voice": "narr"
+},
+"L94": {
+"cap": "Dein kleiner Bruder flüstert:",
+"dur": 1.421,
+"voice": "narr"
+},
+"L95": {
+"cap": "„Jetzt stehst du auf seiner^r Liste.“^r",
+"dur": 1.207,
+"voice": "kid"
+}
+}

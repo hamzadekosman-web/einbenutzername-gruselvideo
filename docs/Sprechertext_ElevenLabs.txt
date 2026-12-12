@@ -1,0 +1,105 @@
+SPRECHERTEXT – für ElevenLabs (Deutsch)
+
+So nimmst du auf:
+- Alles in EINER Datei (MP3 oder WAV).
+- Nach jeder Zeile ca. 1 Sekunde Pause. Daran schneide ich die Zeilen.
+- Zeilen nicht weglassen und keine eigenen Sätze dazwischen.
+- Erzähler: ruhig, düster, leise erzählend wie bei einer Gruselgeschichte.
+- [KIND] = Kinderstimme, [MONSTER] = tiefe, raue Stimme, [PFEIFER] = heiser und flüsternd.
+  Wenn du nur eine Stimme nutzt, ist das auch okay, die Stimmen pitche ich dann selbst.
+
+
+01. Das blaue Rad hat deinen Retter gewählt.
+02. Das rote Rad hat deinen Albtraum gewählt.
+03. Aber die Räder hörten nicht auf!
+04. Alle Retter gegen alle Albträume.
+05. Wirst du überleben?
+06. Es ist ein Uhr fünfundzwanzig nachts.
+07. Weihnachtsmorgen.
+08. Du schleichst mit deinem kleinen Bruder raus, um die größte Lichtershow von Ohio zu sehen.
+09. Dann wird jedes Licht rot.
+10. Schlittenglocken auf dem Dach.
+11. Seine Unartig-Liste hat nur einen Namen.
+12. Deinen.
+13. Und er hat Freunde mitgebracht.
+14. Dann ruft Mama deinen Namen von der Straße.
+15. Aber Mama schläft zu Hause.
+16. Du versteckst deinen Bruder hinter dem riesigen aufblasbaren Weihnachtsmann.
+17. Dann rote Augen, auf dem Dach nebenan.
+18. Ein Blick,
+19. der Hängling erstarrt.
+20. Aber eine Kette reißt Nachtauge aus dem Himmel.
+21. In Rußhorns Sack.
+22. Brumm reißt eine Laterne aus dem Gehweg und schwingt sie.
+23. Rußhorn fängt sie.
+24. Mit einer Hand.
+25. In den Sack.
+26. Weinen, aus dem Gully.
+27. Die Nebelmutter.
+28. Ein kleiner Junge, aus den Bäumen.
+29. [KIND] Mama?
+30. Es ist der Stimmendieb.
+31. Sie folgt ihm.
+32. Sie kommt nie zurück.
+33. Die Luft wird eiskalt.
+34. Der Frostmäher.
+35. Rußhorn schreibt noch einen Namen auf seine Liste.
+36. Frostmäher.
+37. Ketten um die Eissichel.
+38. In den Sack.
+39. Vier Retter.
+40. Vier Verluste.
+41. Rußhorn geht auf dich zu.
+42. [MONSTER] Unartig.
+43. Dann hörst du etwas anderes.
+44. Ein Pfiff.
+45. Weit weg.
+46. Weit weg heißt nah.
+47. Der Hängling fällt auf ihn herab.
+48. Er fängt ihn, ohne hinzusehen.
+49. Vier übrig.
+50. Das Eisgerippe besteht eh fast nur aus Knochen.
+51. Ein Pfiff.
+52. Drei übrig.
+53. Der Kettenhund rennt direkt in den offenen Sack.
+54. Zwei übrig.
+55. Der Stimmendieb benutzt die Stimme von Knochenpfeifers Mutter.
+56. Großer Fehler.
+57. Sie ist die, die ihn verflucht hat.
+58. Einer übrig.
+59. Zwei Monster.
+60. Der Knochenpfeifer pfeift.
+61. Rußhorn schüttelt seine Glocken.
+62. Die Glocken gewinnen.
+63. Ketten schnappen um seinen Hals.
+64. Rußhorn schleift ihn die Straße entlang, mitten durch den riesigen Weihnachtsmann.
+65. Dein Bruder steht jetzt ungeschützt da.
+66. Rußhorn reißt Knochenpfeifers Sack auf.
+67. Knochen überall.
+68. Zum ersten Mal hört der Knochenpfeifer auf zu pfeifen.
+69. Rußhorn stopft ihn in den großen Sack.
+70. Dann greift er nach deinem Bruder.
+71. Dann ein Pfiff.
+72. Aus dem Inneren des Sacks.
+73. Eine knochige Hand reißt heraus und reißt die Glocken von Rußhorns Gürtel.
+74. Keine Glocken mehr.
+75. Sie kämpfen sich bis ganz hoch aufs Dach.
+76. Rußhorn wirft ihn zweimal runter.
+77. Er klettert zweimal wieder hoch.
+78. Der Knochenpfeifer zählt Rußhorns Knochen laut.
+79. Bei neunzig
+80. beißt er ihm den Arm ab.
+81. Nur Knochen.
+82. Kein Blut.
+83. Er fängt wieder an zu zählen.
+84. Nur noch eine Hand.
+85. Bei zweihundertsechs fällt Rußhorn.
+86. Es kostet ihn alles, was er noch hat, um ihn in den Sack zu falten.
+87. Die Hörner zuletzt.
+88. Der Knochenpfeifer hebt seinen Arm auf.
+89. Und die Unartig-Liste.
+90. Er liest einen Namen vor.
+91. [PFEIFER] Deinen.
+92. Er faltet sie in seinen Sack.
+93. Dein kleiner Bruder flüstert:
+94. [KIND] Jetzt stehst du auf seiner Liste.
