@@ -108,3 +108,22 @@ Gelesen: fahniazz/claude-shorts-skills, howznguyen/shorts-kit, ilyass-oa/story-v
 - **NFace:** kantiger Kopf, harte Schattenhälfte mit Rasterpunkten auf der lichtabgewandten Seite (`light` ±1), farbiges Kantenlicht (`pal.rim`), Mandelaugen mit farbiger Iris (`pal.eye`), Keilnase, Glanzstreifen im Haar. Unterschiedliche Hauttöne über `skin`. Jede Instanz braucht eine eindeutige `uid`.
 - **Atmosphäre:** `Rain`, `Dust` (im Lichtkegel), `Fog`, Rasterpunkte `dots`/`dotsL`, Lichtkegel als halbtransparente Polygone.
 - Der Nutzer fand Welt und Schnitt gut. Farbe und eigene Gesichter waren der Wunsch, BEGGYDONE nicht ähnlich sehen.
+
+## Neue Zielrichtung (Dez. 2026): 3D-Blockfiguren-Stil („Roblox-Look“), wie ein Film
+Der Nutzer findet diesen Stil besser als Comic-Noir. Analyse aus 3 Referenzen (48–70 s, 720×1280):
+- **Geschichten:** wahr, erstaunlich und emotional, mit Beweis am Ende (echtes Foto plus Emoji-Overlay).
+  - Tilly Smith, Tsunami 2004
+  - Süleyman Dilbirliği und Ayla, Koreakrieg
+  - Kantinenkraft und 1,5 Mio. $ Chicken Wings (Vera Liddell, Harvey/Illinois, 9 Jahre Haft)
+- **Bild:**
+  - 3D-Blockfiguren mit **2D-Gesichtsdecals**: Ausdruckswechsel durch Austausch des Decals (Grinsen, Schrei, Tränen, X-Augen).
+  - Sehr gesättigte Farben, Bloom, Tiefenunschärfe, leichte chromatische Aberration.
+  - Weitwinkel bzw. Fisheye.
+- **Kamera:** Fast immer in Bewegung (Dolly, Orbit, Kranfahrt). Perspektivwechsel bei jedem Schnitt: Froschperspektive beim Laufen, Vogelperspektive, POV, über die Schulter, extreme Nahaufnahme des Gesichts. Bewegungsunschärfe bei schnellen Moves.
+- **Schnitt:** 29–40 Schnitte pro Video, also alle 1,5–2,4 s. Innerhalb der Einstellung bewegt sich die Kamera.
+- **Untertitel:** 2 Zeilen, weiß mit schwarzer Kontur. Das Schlüsselwort in Großbuchstaben, pro Schlüsselwort eine andere Farbe (cyan, grün, magenta, rot, orange).
+- **Effekte:** Partikel (fliegende Wings, Schnee, Geld), Info-Einblendungen (Kalender „19 MONTHS“, Bildschirme mit Daten, Warnschild „TSUNAMI!“).
+- **Ton:** Erzählerstimme, dazu Figuren-Ausrufe und Schreie sowie Soundeffekte.
+- **Umsetzung bei mir:** Remotion + Three.js (`--gl=swangle`, ca. 1,3 s pro Bild → 60 s Video ca. 40 min).
+  - Blockfiguren prozedural aus Boxen, Gesichter als Canvas-Texturen (eigene Decals, **keine Roblox-Assets oder -Logos**).
+- **Recht:** Echte Fotos am Ende nur mit Rechten, sonst eigene Illustration als „Beweis-Karte“.
