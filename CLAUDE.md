@@ -55,3 +55,25 @@ Liegen in `.claude/skills/`, ohne Hooks. Vor Animationsarbeit lesen:
 - `manim-video`, `video-editing`, `fal-ai-media`: KI-Video, braucht einen fal.ai-Schlüssel.
 - `short-video-distribution`: Veröffentlichen.
 Neu installieren: `bash <ecc>/install.sh --target claude-project --skills <ids>`
+
+## Zielformat des Nutzers (Referenzanalyse, 4 Videos vom Kanal „BEGGYDONE“, Dez. 2026)
+Ziel ist ein **eigener** Stil im gleichen Genre, keine Kopie.
+- **Genre:** Kurz-Crime und „Twist“-Geschichten. Teils echte Fälle (Grim Sleeper, Daniel Petric/Halo 3), teils erfunden (Grab-Pinkler, Ex-Mann mit OPs).
+- **Länge:** 64–68 s, also bewusst über 60 s (TikTok Creator Rewards).
+- **Bild:**
+  - Graustufen-Comic, handgezeichnet, ausdrucksstarke Gesichter (Angst, Grinsen, Schweiß, Tränen).
+  - Farbakzente nur selten (grüner Zettel, grüne Augen, gelber Urin).
+  - Farb-„Tropfen“ oben am Bildrand als Deko.
+- **Schnitt:** 80–100 neue Bilder pro Video, also alle 0,6–0,8 s ein neues Panel. Pro Panel 2–4 Zeichnungen (Animation auf Zweiern bzw. Dreiern, ca. 8 fps). Dazu leichter Zoom.
+- **Untertitel:** 1–2 Wörter gleichzeitig, mittig, weiße Serifenschrift mit Schatten.
+- **Aufbau:**
+  - Hook mit Tat oder Ergebnis im ersten Satz.
+  - Rückblende.
+  - Twist in den letzten 10 s.
+  - Am Ende CTA im Bild: „SEND IT TO YOUR DAD/SISTER“ (Teilen-Trigger).
+- **Meine Lücke:** Zeichenqualität und Mimik. SVG-Figuren reichen dafür nicht.
+  Plan: KI-Bilder mit festem Figuren-Stil (fal.ai, Nano Banana) plus meine Animation (Zoom, Parallaxe, Augen und Mund als Overlay, schnelle Schnitte, Sound, Untertitel).
+- **Recht:**
+  - Echte Fälle nur mit geprüften Fakten.
+  - Keine identifizierbaren lebenden deutschen Privatpersonen (Persönlichkeitsrecht).
+  - Erfundenes nicht als „wahre Geschichte“ ausgeben.
