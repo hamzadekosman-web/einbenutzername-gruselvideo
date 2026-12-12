@@ -99,3 +99,12 @@ Gelesen: fahniazz/claude-shorts-skills, howznguyen/shorts-kit, ilyass-oa/story-v
 - **Abwechslung:** Nicht immer derselbe Look oder Erzähler. Je Video Thema, Look und Stimme passend wählen und protokollieren (Serien-Log).
 - **TikTok-Reichweite:** Videos, die nicht in die For-You-Page kommen, ziehen das ganze Konto runter. Je Video den Anteil der For-You-Zugriffe prüfen und grenzwertige Inhalte (Gewalt, Schimpfwörter) vermeiden.
 - **Qualitätssicherung:** QA-Agenten bzw. -Schritte (Skript, Ton, Bild, Paket) vor jedem Export. Liste bekannter Fehler pflegen.
+
+## Eigener Stil „Noir in Farbe“ (vom Nutzer gewünscht, Standard für Story-Videos)
+- **Welt:** Graustufen zeichnen, per `<Grade>` (Gradient-Map mit 4 Stufen) in die Szenenpalette `PALS` einfärben.
+  - Paletten: night, case, crime, press, shock, factory, paper. Pro Panel über `PAL_OF` gewählt.
+  - Farbverlauf folgt der Story: kalt beim Ermitteln, rot bei Verbrechen, warm beim Schock, hell/mint beim Twist.
+- **Ungefärbt drüber**, mit `<R>` (zitternde Linie) gezeichnet: Gesichter (`NFace`), roter Akzent `#ff2e3d`, Licht und Glühen.
+- **NFace:** kantiger Kopf, harte Schattenhälfte mit Rasterpunkten auf der lichtabgewandten Seite (`light` ±1), farbiges Kantenlicht (`pal.rim`), Mandelaugen mit farbiger Iris (`pal.eye`), Keilnase, Glanzstreifen im Haar. Unterschiedliche Hauttöne über `skin`. Jede Instanz braucht eine eindeutige `uid`.
+- **Atmosphäre:** `Rain`, `Dust` (im Lichtkegel), `Fog`, Rasterpunkte `dots`/`dotsL`, Lichtkegel als halbtransparente Polygone.
+- Der Nutzer fand Welt und Schnitt gut. Farbe und eigene Gesichter waren der Wunsch, BEGGYDONE nicht ähnlich sehen.
