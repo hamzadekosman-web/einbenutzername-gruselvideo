@@ -109,8 +109,8 @@ Gelesen: fahniazz/claude-shorts-skills, howznguyen/shorts-kit, ilyass-oa/story-v
 - **Atmosphäre:** `Rain`, `Dust` (im Lichtkegel), `Fog`, Rasterpunkte `dots`/`dotsL`, Lichtkegel als halbtransparente Polygone.
 - Der Nutzer fand Welt und Schnitt gut. Farbe und eigene Gesichter waren der Wunsch, BEGGYDONE nicht ähnlich sehen.
 
-## Analyse 3D-Blockfiguren-Stil („Roblox-Look“). VOM NUTZER ABGELEHNT, nur Kamera- und Schnittsprache übernehmen
-Der Nutzer will **keinen Roblox-Look**, sondern echte, menschliche Figuren (siehe unten). Analyse aus 3 Referenzen (48–70 s, 720×1280):
+## Analyse 3D-Blockfiguren-Stil („Roblox-Look“). DAS IST DER GEWÄHLTE STIL
+Klarstellung des Nutzers: Blockfiguren ja, aber jede Figur bildet die echte Person der Geschichte nach (siehe unten). Analyse aus 3 Referenzen (48–70 s, 720×1280):
 - **Geschichten:** wahr, erstaunlich und emotional, mit Beweis am Ende (echtes Foto plus Emoji-Overlay).
   - Tilly Smith, Tsunami 2004
   - Süleyman Dilbirliği und Ayla, Koreakrieg
@@ -128,10 +128,11 @@ Der Nutzer will **keinen Roblox-Look**, sondern echte, menschliche Figuren (sieh
   - Blockfiguren prozedural aus Boxen, Gesichter als Canvas-Texturen (eigene Decals, **keine Roblox-Assets oder -Logos**).
 - **Recht:** Echte Fotos am Ende nur mit Rechten, sonst eigene Illustration als „Beweis-Karte“.
 
-## Entscheidung des Nutzers: echte Charaktere
-- Figuren sollen wie echte Menschen aussehen. Bei wahren Geschichten werden die realen Personen zu „unseren“ Figuren: eigener Stil, aber erkennbar Alter, Herkunft, Kleidung, Epoche.
-- Übernehmen aus den Referenzen: Film-Kamerasprache (Perspektivwechsel, Fahrten, Nahaufnahmen), Dialoge, Schreie, Ende mit Beweis-Karte.
-- Recht:
-  - Zeitgeschichte und öffentliche Personen sind darstellbar.
-  - Opfer und Privatpersonen respektvoll zeigen, nichts Erfundenes als Fakt.
-  - Keine echten Fotos ohne Rechte.
+## Entscheidung des Nutzers (final): Blockfiguren, die echten Personen nachempfunden sind
+- Stil: 3D-Blockfiguren wie in den Referenzen, aber **eigene** Modelle und Gesichter, keine Roblox-Assets oder -Logos.
+- Jede reale Person der Story wird als Blockfigur nachgebaut: Haarfarbe und Frisur, Hautton, Alter (graue Haare, Bart, Brille), typische Kleidung und Uniform, Accessoires, Epoche.
+- **Keine echten Fotos** im Video.
+- Übernehmen aus den Referenzen: Filmkamera (Perspektivwechsel, Fahrten, Fisheye, Nahaufnahmen), 2D-Gesichtsdecals für Mimik, Dialoge und Schreie, satte Farben, Partikel, Info-Einblendungen, Beweis-Karte am Ende (gezeichnet).
+- Budget: Nutzer hat **kein Geld für ElevenLabs oder fal.ai**, also nur kostenlose, kommerziell erlaubte Werkzeuge.
+  - Stimme: Chatterbox Multilingual (MIT) oder Piper Thorsten (emotional), dazu optional die eigene Stimme des Nutzers.
+  - Nicht verwenden: XTTS, F5, Fish (nur nicht-kommerziell) und Edge-TTS (Nutzungsbedingungen).
