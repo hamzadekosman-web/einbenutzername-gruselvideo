@@ -14,6 +14,8 @@ Chromium für Remotion: `--browser-executable=/opt/pw-browsers/chromium_headless
 - **Three.js mit GPU:** `--gl=angle` statt `--gl=swangle`. Test3D: 30 Bilder in 11 s (angle) statt 38 s (swangle), ca. 3,4× schneller.
 - **Blender mit GPU:** Cycles nutzt OptiX auf der GTX 1650 (in den Blender-Voreinstellungen gespeichert, `tools/blender_gpu.py`). Achtung: `read_factory_settings` setzt das zurück → in eigenen Skripten danach `blender_gpu.enable(scene)` aufrufen (Beispiel `tools/blender_test.py`). Testszene 540×960, 256 Samples: GPU 50 s, CPU 153 s.
 - Aufruf: `blender -b --python tools/blender_test.py -- GPU` (oder `CPU`), Samples über Umgebungsvariable `SAMPLES`. Nur 4 GB VRAM: große Szenen/Texturen sparsam halten.
+- **Benchmark Blockfiguren-Szene 1080×1920** (`tools/blender_bench.py`, Kantine, 2 Figuren, Tiefenunschärfe): EEVEE 16 Samples 1,2 s/Bild, EEVEE 64 Samples 3,6 s/Bild, Cycles 32 Samples + OptiX-Denoise 60 s/Bild. Optisch kaum Unterschied → **EEVEE ist der Weg für hohe Qualität** (65-s-Video ca. 40 min bis 2 h).
+- **Referenzvideos (Dez. 2026 selbst angesehen):** Der Look kommt nicht von Raytracing, sondern von Game-Engine-Optik: detailreiche Kulissen voller Requisiten, Fisheye/Weitwinkel, starke Tiefenunschärfe, Bloom, Vignette, chromatische Aberration, Bewegungsunschärfe. Figuren mit abgerundeten Gliedern und C-förmigen Händen, sehr ausdrucksstarke 2D-Gesichter. 29–40 Schnitte pro Video (48–70 s).
 
 ## Pipeline (2D, Remotion + SVG)
 1. `build/lines.txt`: Sprechertext, eine Zeile je Satz: `ID|Untertitel mit wort^r / wort^b (rot/blau hervorgehoben)|Aussprache (optional)|Stimme (narr/kid/monster/silbon)`.
