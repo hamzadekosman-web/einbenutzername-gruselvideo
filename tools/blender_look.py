@@ -12,7 +12,7 @@ FACES = os.path.join(ROOT, 'assets', 'faces')
 OUT = os.path.join(ROOT, 'out', 'look')
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 MODE = args[0] if args else 'still'
-SAMPLES = int(args[1]) if len(args) > 1 else 32
+SAMPLES = int(args[1]) if len(args) > 1 else 16  # 16 sieht gemessen gleich aus wie 32 (PSNR ~50 dB)
 random.seed(3)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -326,12 +326,19 @@ e.taa_render_samples = SAMPLES
 e.use_raytracing = os.environ.get('RT', '1') == '1'
 e.use_shadows = True
 e.use_fast_gi = True
+# Schatten effizienter: halbe Schattenaufloesung, grobere Maximalaufloesung je Licht.
+# Gemessen: ~10 % schneller, Bild praktisch identisch (PSNR 52 dB).
+e.shadow_resolution_scale = 0.5
+for _l in bpy.data.lights:
+    _l.shadow_maximum_resolution = 0.004
 S.render.use_motion_blur = True
 S.render.motion_blur_shutter = 0.5
 S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, int(os.environ.get('PCT', '100'))
 S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Punchy'
 S.view_settings.exposure = float(os.environ.get('EXPO', '-0.3'))
 S.render.image_settings.file_format = 'PNG'
+# Nur fuer Messungen: beliebige Einstellungen per Umgebungsvariable TWEAK (Python-Code)
+exec(os.environ.get('TWEAK', ''))
 
 # ---------- Nachbearbeitung (Compositor): Bloom, Fisheye + Farbsaeume, Vignette ----------
 ng = bpy.data.node_groups.new('post', 'CompositorNodeTree')
@@ -362,7 +369,10 @@ Lk.new(darken.outputs[2], vig.inputs[6])
 Lk.new(ld.outputs['Image'], vig.inputs[7])
 Lk.new(bl.outputs['Image'], vig.inputs['Factor'])
 Lk.new(vig.outputs[2], go.inputs[0])
-S.compositing_node_group = ng
+if os.environ.get('COMP', '1') == '1':
+    S.compositing_node_group = ng
+S.render.compositor_device = os.environ.get('COMPDEV', 'GPU')
+print('COMPDEV', S.render.compositor_device)
 
 # ---------- Rendern ----------
 os.makedirs(OUT, exist_ok=True)
@@ -373,6 +383,7 @@ if MODE == 'still':
         S.frame_set(f); S.render.filepath = os.path.join(OUT, f'still_{tag}.png')
         t = time.time(); bpy.ops.render.render(write_still=True); print('STILL', tag, round(time.time() - t, 1), 's')
 else:
+    S.frame_start = int(os.environ.get('FSTART', S.frame_start))
     S.frame_end = int(os.environ.get('FRAMES', S.frame_end))
     S.render.filepath = os.path.join(OUT, os.environ.get('PREFIX', 'f_'))
     bpy.ops.render.render(animation=True)
