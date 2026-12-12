@@ -109,8 +109,8 @@ Gelesen: fahniazz/claude-shorts-skills, howznguyen/shorts-kit, ilyass-oa/story-v
 - **Atmosphäre:** `Rain`, `Dust` (im Lichtkegel), `Fog`, Rasterpunkte `dots`/`dotsL`, Lichtkegel als halbtransparente Polygone.
 - Der Nutzer fand Welt und Schnitt gut. Farbe und eigene Gesichter waren der Wunsch, BEGGYDONE nicht ähnlich sehen.
 
-## Neue Zielrichtung (Dez. 2026): 3D-Blockfiguren-Stil („Roblox-Look“), wie ein Film
-Der Nutzer findet diesen Stil besser als Comic-Noir. Analyse aus 3 Referenzen (48–70 s, 720×1280):
+## Analyse 3D-Blockfiguren-Stil („Roblox-Look“). VOM NUTZER ABGELEHNT, nur Kamera- und Schnittsprache übernehmen
+Der Nutzer will **keinen Roblox-Look**, sondern echte, menschliche Figuren (siehe unten). Analyse aus 3 Referenzen (48–70 s, 720×1280):
 - **Geschichten:** wahr, erstaunlich und emotional, mit Beweis am Ende (echtes Foto plus Emoji-Overlay).
   - Tilly Smith, Tsunami 2004
   - Süleyman Dilbirliği und Ayla, Koreakrieg
@@ -127,3 +127,11 @@ Der Nutzer findet diesen Stil besser als Comic-Noir. Analyse aus 3 Referenzen (4
 - **Umsetzung bei mir:** Remotion + Three.js (`--gl=swangle`, ca. 1,3 s pro Bild → 60 s Video ca. 40 min).
   - Blockfiguren prozedural aus Boxen, Gesichter als Canvas-Texturen (eigene Decals, **keine Roblox-Assets oder -Logos**).
 - **Recht:** Echte Fotos am Ende nur mit Rechten, sonst eigene Illustration als „Beweis-Karte“.
+
+## Entscheidung des Nutzers: echte Charaktere
+- Figuren sollen wie echte Menschen aussehen. Bei wahren Geschichten werden die realen Personen zu „unseren“ Figuren: eigener Stil, aber erkennbar Alter, Herkunft, Kleidung, Epoche.
+- Übernehmen aus den Referenzen: Film-Kamerasprache (Perspektivwechsel, Fahrten, Nahaufnahmen), Dialoge, Schreie, Ende mit Beweis-Karte.
+- Recht:
+  - Zeitgeschichte und öffentliche Personen sind darstellbar.
+  - Opfer und Privatpersonen respektvoll zeigen, nichts Erfundenes als Fakt.
+  - Keine echten Fotos ohne Rechte.
