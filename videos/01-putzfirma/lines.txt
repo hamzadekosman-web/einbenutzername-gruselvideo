@@ -1,0 +1,20 @@
+L01|Diese Putzfirma kassiert dreißig Euro pro Stunde.
+L02|Aber am Ende bleiben ihr nur ein paar Euro.
+L03|Wie verdient so eine Firma überhaupt ihr Geld?
+L04|Das Geheimnis sind nicht die einmaligen Aufträge.
+L05|Es sind feste Verträge.
+L06|Ein Büro, jeden Werktag geputzt, bringt zum Beispiel fünfzehnhundert Euro im Monat.
+L07|Das sind achtzehntausend Euro im Jahr, von nur einem Kunden.
+L08|Dazu kommen Extras: Fenster, Umzüge, Baustellen und Winterdienst.
+L09|Doch jetzt kommt der Haken.
+L10|Von hundert Euro Umsatz gehen etwa sechzig bis siebzig an das Personal.
+L11|Denn Lohn, Urlaub, Krankheit und Sozialabgaben zahlt die Firma.
+L12|Dann noch Putzmittel, Maschinen, Autos, Sprit und Versicherung.
+L13|Übrig bleiben oft nur fünf bis fünfzehn Euro.
+L14|Bei dreißig Euro pro Stunde sind das gerade mal zwei bis vier Euro.
+L15|Darum gewinnen die Firmen, die schlau arbeiten.
+L16|Kunden in derselben Gegend, damit kaum Fahrzeit verloren geht.
+L17|Spezialaufträge wie Arztpraxen, die besser zahlen.
+L18|Und vor allem: Zuverlässigkeit.
+L19|Denn Kunden wechseln fast immer, wenn einfach niemand kommt.
+L20|Würdest du eine Putzfirma gründen? Schreib es in die Kommentare.

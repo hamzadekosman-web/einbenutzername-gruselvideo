@@ -1,6 +1,7 @@
 import React from "react";
 import { PhantomTest, PHANTOM_TOTAL } from "./comic/PhantomTest";
 import { Test3D } from "./three/Test3D";
+import { PutzVideo, PUTZ_TOTAL } from "./explainer/PutzVideo";
 import { Composition, AbsoluteFill, Sequence, Audio, Freeze, staticFile } from "remotion";
 import { SHOTS, CAST, MONSTER_SHEET, FPS } from "./scenes/story";
 import { Shot } from "./fx/Fx";
@@ -45,4 +46,5 @@ export const Root: React.FC = () => <>
   <Composition id="CharacterSheet" component={Sheet} durationInFrames={1} fps={FPS} width={2000} height={260 + CAST.length * 620 + MONSTER_SHEET.length * 1080} />
   <Composition id="Test3D" component={Test3D} durationInFrames={90} fps={FPS} width={1080} height={1920} />
   <Composition id="PhantomTest" component={PhantomTest} durationInFrames={PHANTOM_TOTAL} fps={30} width={1080} height={1920} />
+  <Composition id="PutzVideo" component={PutzVideo} durationInFrames={PUTZ_TOTAL} fps={30} width={1080} height={1920} />
 </>;

@@ -147,3 +147,13 @@ Klarstellung des Nutzers: Blockfiguren ja, aber jede Figur bildet die echte Pers
 - Budget: Nutzer hat **kein Geld für ElevenLabs oder fal.ai**, also nur kostenlose, kommerziell erlaubte Werkzeuge.
   - Stimme: Chatterbox Multilingual (MIT) oder Piper Thorsten (emotional), dazu optional die eigene Stimme des Nutzers.
   - Nicht verwenden: XTTS, F5, Fish (nur nicht-kommerziell) und Edge-TTS (Nutzungsbedingungen).
+
+## Erklärvideos, Stil „Hell & Klar“ (erstes Video: `videos/01-putzfirma/`, Dez. 2026)
+- Für Wissens- und Geld-Themen statt Noir: flache, kräftige Farbflächen (mint, navy, gelb, koralle, creme), schräge Streifen im Hintergrund, zitternde Tuschelinie (`SketchDefs amount=2.4`), NFace-Figuren mit farbigem Oberkörper (`Person who=cleaner|boss|client`).
+- Code: `src/explainer/PutzVideo.tsx` (21 Szenen, `SCENES`, `CAPY`); Daten über `videos/01-putzfirma/build.py` → `src/data/putz.json` + `public/putz_mix.wav`. Pops/Icons erscheinen genau auf dem gesprochenen Wort (`bt(from, "L08", wortIndex)`).
+- Ton aus `build.py`: Musikbett (Pluck-Loop 104 BPM), Pops, Ding, Buzz, Stempel selbst per numpy erzeugt, Musik unter der Stimme geduckt. Ergebnis ca. −15 LUFS.
+- Untertitel zeigen Zahlen als Ziffern (`SHOW`-Tabelle: „fünfzehnhundert“ → 1.500), „€“ immer an die Zahl davor hängen.
+- Piper Thorsten ist schnell (ca. 220–240 Wörter/min selbst bei `length_scale 1.17`). Mit Pausen von 0,3–0,6 s zwischen Sätzen wirkt es trotzdem gut.
+- Fehler beim ersten Durchlauf: `Big` hat Standard-x 540, in verschobenen Gruppen `x={0}` setzen. Untertitel kollidierten mit Überschriften und Beschriftungen → im Kontaktbogen jede Szene prüfen.
+- Render: 56 s in ca. 5 min (`--concurrency=4`, mehr Kerne gibt es hier nicht).
+- Zahlen in Erklärvideos als „grobe Richtwerte“ kennzeichnen.
